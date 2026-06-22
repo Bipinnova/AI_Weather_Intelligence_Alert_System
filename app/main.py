@@ -22,7 +22,7 @@ app = FastAPI(
 )
 
 
-@app.get("/")
+@app.get("/", include_in_schema=False)
 def home():
     return {
         "message":
